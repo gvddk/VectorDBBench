@@ -1,6 +1,7 @@
 from ..backend.clients.alisql.cli import AliSQLHNSW
 from ..backend.clients.alloydb.cli import AlloyDBScaNN
 from ..backend.clients.aws_opensearch.cli import AWSOpenSearch
+from ..backend.clients.cosmosdb_nosql.cli import CosmosDBNoSQL
 from ..backend.clients.clickhouse.cli import Clickhouse
 from ..backend.clients.cockroachdb.cli import CockroachDB as CockroachDBCli
 from ..backend.clients.doris.cli import Doris
@@ -28,6 +29,7 @@ from ..backend.clients.zilliz_cloud.cli import ZillizAutoIndex
 from .batch_cli import BatchCli
 from .cli import cli
 
+cli.add_command(CosmosDBNoSQL)
 cli.add_command(PgVectorHNSW)
 cli.add_command(PgVectoRSHNSW)
 cli.add_command(PgVectoRSIVFFlat)

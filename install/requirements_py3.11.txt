@@ -26,3 +26,4 @@ clickhouse_connect
 pyvespa
 mysql-connector-python
 packaging
+azure-cosmos>=4.7.0

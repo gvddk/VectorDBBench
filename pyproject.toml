@@ -75,6 +75,7 @@ all = [
     "pyvespa",
     "lancedb",
     "mysql-connector-python",
+    "azure-cosmos>=4.7.0",
 ]
 
 qdrant          = [ "qdrant-client" ]
@@ -102,6 +103,7 @@ lancedb         = [ "lancedb" ]
 oceanbase       = [ "mysql-connector-python" ]
 alisql          = [ "mysql-connector-python" ]
 doris           = [ "doris-vector-search" ]
+cosmosdb        = [ "azure-cosmos>=4.7.0" ]
 
 [project.urls]
 "repository" = "https://github.com/zilliztech/VectorDBBench"
